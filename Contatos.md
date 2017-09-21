@@ -5,7 +5,7 @@ Twitter: [https://twitter.com/agathaalvescas1](https://twitter.com/agathaalvesca
 About.me: [https://about.me/agathacastroalves](https://about.me/agathacastroalves) <br/>
 Google Plus:[https://plus.google.com/collection/wT5kEE?hl=pt_BR](https://plus.google.com/collection/wT5kEE?hl=pt_BR) <br/>
 Youtube:[https://youtu.be/tKlltWS-gzU](https://youtu.be/tKlltWS-gzU) <br/>
-Github: [LINK](LINK)<br/>
-Tumblr: [LINK](LINK)<br/>
-Flickr: [LINK](LINK)<br/>
-Pintrest: [LINK](LINK)<br/>
+Github: [https://github.com/agathaalvescastro/Subtramina/wiki/Contatos](https://github.com/agathaalvescastro/Subtramina/wiki/Contatos)<br/>
+Tumblr: [https://agathaalvescastro.tumblr.com/](https://agathaalvescastro.tumblr.com/)<br/>
+Flickr: [https://www.flickr.com/photos/159576693@N02/37194464792/in/dateposted-public/](https://www.flickr.com/photos/159576693@N02/37194464792/in/dateposted-public/)<br/>
+Pintrest: [https://br.pinterest.com/pin/669629038316779247/](https://br.pinterest.com/pin/669629038316779247/)<br/>
